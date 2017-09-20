@@ -32,4 +32,4 @@
 `heroku run:detached java -jar moosic.jar -Xmx100M`  
 
 <big>**Thats it! You have successfully hosted your very own Moosic bot for free! You will have to remake an application and redo the process after 22 days! Have fun!
-If you have any doubts, feel free to join our support server [Here](https://discord.io/botz)**<big>
+If you have any doubts, feel free to join our support server [Here](https://discord.gg/nbk)**<big>
